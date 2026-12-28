@@ -1,10 +1,6 @@
 <div align="center">
 
-<a href="https://novastackhub.com"><img src="https://novastackhub.com/img/logo.png" alt="Novastackhub" height="90"></a>
-
-# Novastackhub
-
-**Empowering Digital Vision**
+<a href="https://novastackhub.com"><img src="./banner.svg" alt="Novastackhub · Empowering Digital Vision" width="100%"></a>
 
 Custom ERP, POS, FBR digital invoicing and business automation software, built in Karachi, Pakistan, for businesses worldwide.
 
